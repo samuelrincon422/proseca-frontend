@@ -1,0 +1,3 @@
+[submodule "proseca-shared"]
+	path = proseca-shared
+	url = https://github.com/samuelrincon422/proseca-shared.git
